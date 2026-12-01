@@ -11,4 +11,4 @@ Repository maintaining my LeetCode solutions for **CAP1008 (C Programming)** CA-
 
 | # | Problem | Difficulty | Solution |
 | :--- | :--- | :--- | :--- |
-| 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | [solution.c](./2235-Add%20Two%20Integers/solution.c) |
+| 2235 | [Add Two Integers](https://leetcode.com/problems/add-two-integers/) | Easy | [solution.c](https://github.com/Sarafrjdns/CA3-Leetcode/blob/main/2235-Add%20Two%20Integers) |
